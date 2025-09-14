@@ -1,0 +1,7 @@
+services:
+  app:
+    build:
+      context: .
+    container_name: steam_game_news_notifier_bot_ctn
+    env_file:
+      - .env

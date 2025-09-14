@@ -1,0 +1,14 @@
+{
+  "games": [
+    {
+      "appid": 1331550,
+      "name": "Big Ambitions"
+    },
+    {
+      "appid": 1594320,
+      "name": "Captain of Industry"
+    }
+  ],
+  "state_path": "notification_state.json",
+  "log_level": "debug"
+}

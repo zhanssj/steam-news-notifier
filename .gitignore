@@ -1,0 +1,4 @@
+bin
+
+.env
+notification_state.json
