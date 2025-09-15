@@ -7,6 +7,10 @@
     {
       "appid": 1594320,
       "name": "Captain of Industry"
+    },
+    {
+      "appid": 949230,
+      "name": "Cities: Skylines II"
     }
   ],
   "state_path": "notification_state.json",
