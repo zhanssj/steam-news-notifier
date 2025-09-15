@@ -32,7 +32,7 @@ func Load(path string) (*Config, error) {
 	}
 
 	if err = godotenv.Load(); err != nil {
-		slog.Warn("Env file not found")
+		slog.Warn("Error loading .env file", "error", err)
 	}
 
 	if token := os.Getenv("TELEGRAM_TOKEN"); token != "" {
